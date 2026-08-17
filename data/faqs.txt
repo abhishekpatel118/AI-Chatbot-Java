@@ -1,0 +1,29 @@
+# FAQ Knowledge Base
+# Format: category|question|keywords(comma-separated)|answer
+# Lines starting with # are comments and are ignored.
+# This file is loaded at startup and can grow over time as the bot
+# is "trained" via the GUI's Teach panel (new entries are appended here).
+
+General|What is your name?|name,who,you|I'm SupportBot, a Java-based chatbot built to answer your frequently asked questions.
+General|What can you do?|what,can,do,help,capabilities|I can answer common support questions, chat a little, and learn new answers when you teach me through the Teach panel.
+General|How do I contact support?|contact,support,help,reach,human|You can reach our human support team at support@example.com or call +1-800-555-0199, Monday to Friday, 9am to 6pm.
+General|What are your working hours?|working,hours,open,time,available|Our support team is available Monday to Friday, from 9 AM to 6 PM (local time).
+Account|How do I create an account?|create,account,sign up,register|To create an account, click "Sign Up" on the top right of the homepage, then fill in your email and password.
+Account|How do I reset my password?|reset,password,forgot,change password|Click "Forgot Password" on the login page, enter your registered email, and follow the link we send you to reset it.
+Account|How do I delete my account?|delete,account,remove,close account|Go to Account Settings > Privacy > Delete Account. Note that this action is permanent and cannot be undone.
+Account|How do I update my profile information?|update,profile,edit,change info|Go to Account Settings > Profile, edit the fields you want to change, then click Save.
+Billing|What payment methods do you accept?|payment,methods,pay,credit card,paypal|We accept Visa, MasterCard, American Express, and PayPal.
+Billing|How do I get a refund?|refund,money back,return|Refunds can be requested within 30 days of purchase from Account Settings > Billing > Request Refund.
+Billing|Where can I see my invoices?|invoice,invoices,receipt,billing history|You can view and download all your invoices under Account Settings > Billing > Invoice History.
+Billing|How do I cancel my subscription?|cancel,subscription,unsubscribe|Go to Account Settings > Billing > Subscription and click "Cancel Subscription". You'll retain access until the end of the billing period.
+Technical|The app is not loading, what should I do?|app,not loading,crash,error,not working|Try clearing your browser cache, restarting the app, or checking your internet connection. If the issue persists, contact support.
+Technical|How do I update the app?|update,app,upgrade,new version|Go to your device's app store, search for our app, and tap "Update" if a new version is available.
+Technical|Is there a mobile app available?|mobile,app,ios,android,phone|Yes, our app is available for both iOS and Android on the App Store and Google Play.
+Technical|How do I enable dark mode?|dark mode,theme,night mode|Go to Settings > Appearance and toggle "Dark Mode" on.
+Shipping|How long does shipping take?|shipping,delivery,how long,arrive|Standard shipping takes 3-5 business days; express shipping takes 1-2 business days.
+Shipping|Do you ship internationally?|ship,international,worldwide,abroad|Yes, we ship to over 50 countries worldwide. Shipping fees vary by destination.
+Shipping|How can I track my order?|track,order,tracking,shipment status|Once your order ships, you'll receive an email with a tracking link. You can also check order status in "My Orders".
+Policy|What is your privacy policy?|privacy,policy,data,personal information|We only collect data necessary to provide our services and never sell your personal information to third parties. Full details are on our Privacy Policy page.
+Policy|What is your return policy?|return,policy,exchange|Items can be returned within 30 days of delivery in original condition for a full refund or exchange.
+
+Billing|Do you offer a free trial?|free,trial,demo,try|Yes, we offer a 14-day free trial with no credit card required.
