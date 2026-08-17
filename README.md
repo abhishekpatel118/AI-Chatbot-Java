@@ -1,33 +1,15 @@
-# SupportBot — Java AI Chatbot
+# AI Chatbot – Java NLP
 
-A self-contained, dependency-free Java chatbot that answers frequently
-asked questions using a small NLP pipeline, blends in rule-based small
-talk, and can be "taught" new answers live from its GUI.
+A Java-based Artificial Intelligence Chatbot designed for interactive and real-time communication. The chatbot uses Natural Language Processing (NLP) techniques and rule-based logic to understand user queries and provide appropriate responses.
 
 ## Features
-
-- **NLP preprocessing** — tokenization, stopword removal, and a light
-  suffix-stripping stemmer (`NLPProcessor.java`) so "shipping", "ships",
-  and "shipped" are treated as the same concept.
-- **ML-style matching** — each FAQ is stored as a term-frequency vector.
-  User input is vectorized the same way and matched with **cosine
-  similarity** blended with **Jaccard keyword overlap**
-  (`KnowledgeBase.java`). This is a nearest-neighbor / bag-of-words
-  classifier, a standard lightweight approach for FAQ bots.
-- **Rule-based layer** — regex-driven handling of greetings, farewells,
-  thanks, and "who are you" / "how are you" small talk
-  (`ChatEngine.java`), which is faster and more reliable than
-  statistical matching for these fixed patterns.
-- **Trainable knowledge base** — `data/faqs.txt` holds every Q&A pair.
-  New answers taught through the GUI's **Teach** dialog are added to
-  memory immediately and appended to that file, so the bot keeps the
-  knowledge across restarts.
-- **Unanswered-question logging** — anything the bot can't confidently
-  match is logged to `data/unanswered.txt`, giving you a ready-made
-  worklist of what to teach it next.
-- **Real-time GUI** — a Swing chat window with message bubbles
-  (`ChatGUI.java`). A console fallback (`Main.java --console`) is
-  included for headless/CI environments.
+🤖 AI-based conversational chatbot
+🧠 Natural Language Processing (NLP)
+💬 Rule-based response generation
+📚 Frequently Asked Questions (FAQ) support
+🖥️ Interactive Java GUI
+⚡ Real-time user interaction
+🔄 Continuous conversation support
 
 ## Project structure
 
@@ -96,4 +78,8 @@ SupportBot: Standard shipping takes 3-5 business days; express shipping
 You: thanks!
 SupportBot: You're welcome!
 ```
+## Author
+"Abhishek Patel"
+
+This project is created for educational and academic purposes.
 "# AI-Chatbot-Java" 
