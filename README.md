@@ -83,26 +83,6 @@ Two ways to add new answers:
 
    Lines starting with `#` are treated as comments.
 
-## How matching works (design notes)
-
-1. User text and every FAQ's `question + keywords` are run through the
-   same pipeline: lowercase → tokenize → drop stopwords → stem.
-2. Each side becomes a term-frequency vector.
-3. Similarity = `0.7 × cosine(query, faq) + 0.3 × jaccard(query, faq)`.
-   Cosine rewards matching term emphasis; Jaccard rewards raw keyword
-   overlap regardless of sentence length — blending them makes the
-   matcher forgiving of both short keyword-style queries and full
-   natural-language questions.
-4. If the best score is below `KnowledgeBase.CONFIDENCE_THRESHOLD`
-   (0.32), the bot admits it doesn't know, logs the question, and
-   optionally suggests the closest FAQ as a "Did you mean...?" hint.
-
-This keeps the whole system transparent and debuggable (you can always
-see exactly why a given answer was chosen) while still generalizing
-beyond exact string matches — e.g. "How can I get my money back?"
-correctly matches the refund FAQ even though it shares no exact phrase
-with the trained question "How do I get a refund?".
-
 ## Sample session
 
 ```
